@@ -19,7 +19,7 @@
     "health": "node ./src/health.js"
   },
   "dependencies": {
-    "cron": "^4.4.0"
+    "cron": "^4.4.2"
   },
   "packageManager": "pnpm@12.18.0"
 }

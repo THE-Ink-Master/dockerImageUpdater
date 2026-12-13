@@ -39,5 +39,5 @@ try {
 }
 
 process.on("SIGTERM", function(code_signal_error){
-    process.exit(0)
+    process.exit(143)
 })

@@ -83,7 +83,7 @@ export async function run(webhook) {
     const images = await new Promise((resolve, reject) => {
       const dockerList = {
         socketPath: "/var/run/docker.sock",
-        path: "/v1.56/images/json",
+        path: "/v1.55/images/json",
         method: "GET",
       };
       const req = http.request(dockerList, (res) => {
