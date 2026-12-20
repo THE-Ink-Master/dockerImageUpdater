@@ -167,16 +167,16 @@ importers:
   .:
     dependencies:
       cron:
-        specifier: ^4.4.2
-        version: 4.4.2
+        specifier: ^5.0.0
+        version: 5.0.0
 
 packages:
 
   '@types/luxon@3.7.6':
     resolution: {integrity: sha512-6KSjliQAXK8ZLgFQO4B7iE4Rpf/B3rItzCFuXezBY/XIAGxOdLd7vRNK9/StRPwiS/yJsVbB7HKpW46B8tcEuQ==}
 
-  cron@4.4.2:
-    resolution: {integrity: sha512-sXlg/D5CdX7M4q3isDCbBD3XCHXExr3yBFwfZ1xaSe/IUVd3DmsnVzeSRjLlJeohbK+j4UtdKmY9k735RMl5XQ==}
+  cron@5.0.0:
+    resolution: {integrity: sha512-Jpg6T2kOff2VbEWuK23gqYT443RSVJobWyk8yWyR4eVQqiYHA8X8EZjQWLqrM0qXFzs+Na2bgqdJmKlM3fnjAA==}
     engines: {node: '>=18.x'}
 
   luxon@3.7.2:
@@ -187,7 +187,7 @@ snapshots:
 
   '@types/luxon@3.7.6': {}
 
-  cron@4.4.2:
+  cron@5.0.0:
     dependencies:
       '@types/luxon': 3.7.6
       luxon: 3.7.2
